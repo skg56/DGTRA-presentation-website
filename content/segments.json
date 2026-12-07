@@ -1,0 +1,194 @@
+[
+  {
+    "segmentId": "seg-1",
+    "frameIndex": 0,
+    "audioFile": "audio/001.mp3",
+    "captionFile": "captions/001.vtt",
+    "text": "Digitra provides digital transformation from strategy to delivery for leaders in the AECO and manufacturing industries.",
+    "durationMs": 7000
+  },
+  {
+    "segmentId": "seg-2",
+    "frameIndex": 1,
+    "audioFile": "audio/002.mp3",
+    "captionFile": "captions/002.vtt",
+    "text": "Digitra acts as a global digital BIM and engineering partner. The firm connects technical work from India to standards used in the United States, United Kingdom, Europe, and Australia.",
+    "durationMs": 12000
+  },
+  {
+    "segmentId": "seg-3",
+    "frameIndex": 1,
+    "audioFile": "audio/003.mp3",
+    "captionFile": "captions/003.vtt",
+    "text": "Bridging technical excellence with global standards helps projects meet specific regional requirements across several continents.",
+    "durationMs": 6000
+  },
+  {
+    "segmentId": "seg-4",
+    "frameIndex": 2,
+    "audioFile": "audio/004.mp3",
+    "captionFile": "captions/004.vtt",
+    "text": "The company provides end-to-end design and digital technology. These design innovations generate menu-based solutions using actionable data for AECO and manufacturing leaders.",
+    "durationMs": 9000
+  },
+  {
+    "segmentId": "seg-5",
+    "frameIndex": 2,
+    "audioFile": "audio/005.mp3",
+    "captionFile": "captions/005.vtt",
+    "text": "By integrating design with data, the firm helps leaders make informed decisions throughout the project lifecycle.",
+    "durationMs": 7000
+  },
+  {
+    "segmentId": "seg-6",
+    "frameIndex": 0,
+    "audioFile": "audio/006.mp3",
+    "captionFile": "captions/006.vtt",
+    "text": "We have looked at Digitra's identity as a global partner and its focus on integrated design. Now we transition into Services and Delivery.",
+    "durationMs": 10000
+  },
+  {
+    "segmentId": "seg-7",
+    "frameIndex": 3,
+    "audioFile": "audio/007.mp3",
+    "captionFile": "captions/007.vtt",
+    "text": "The service delivery includes compliance, risk management, and ISO 19650 advisory. Projects are aligned with global standards through roadmaps, maturity audits, and Common Data Environment implementation.",
+    "durationMs": 11000
+  },
+  {
+    "segmentId": "seg-8",
+    "frameIndex": 3,
+    "audioFile": "audio/008.mp3",
+    "captionFile": "captions/008.vtt",
+    "text": "Strategic roadmaps and maturity audits ensure that every project meets international requirements for data management.",
+    "durationMs": 6000
+  },
+  {
+    "segmentId": "seg-9",
+    "frameIndex": 4,
+    "audioFile": "audio/009.mp3",
+    "captionFile": "captions/009.vtt",
+    "text": "The engineering pillars cover multiple disciplines, including architecture, structural engineering, and MEP. This unified design approach supports the entire asset lifecycle.",
+    "durationMs": 9000
+  },
+  {
+    "segmentId": "seg-10",
+    "frameIndex": 5,
+    "audioFile": "audio/010.mp3",
+    "captionFile": "captions/010.vtt",
+    "text": "For operational precision, integrated delivery ensures field readiness. This is achieved through coordinated shop drawings, trade coordination, and scan-to-BIM services for as-built reality.",
+    "durationMs": 10000
+  },
+  {
+    "segmentId": "seg-11",
+    "frameIndex": 5,
+    "audioFile": "audio/011.mp3",
+    "captionFile": "captions/011.vtt",
+    "text": "Using scan-to-BIM services allows teams to capture the actual conditions of a building for as-built reality.",
+    "durationMs": 7000
+  },
+  {
+    "segmentId": "seg-12",
+    "frameIndex": 0,
+    "audioFile": "audio/012.mp3",
+    "captionFile": "captions/012.vtt",
+    "text": "We have reviewed engineering pillars and field coordination. Next, we will discuss long-term asset management and the technology stack.",
+    "durationMs": 8000
+  },
+  {
+    "segmentId": "seg-13",
+    "frameIndex": 6,
+    "audioFile": "audio/013.mp3",
+    "captionFile": "captions/013.vtt",
+    "text": "Lifecycle asset management focuses on long-term operations. The firm uses COBie-compliant databases and digital twin support to improve return on investment.",
+    "durationMs": 9000
+  },
+  {
+    "segmentId": "seg-14",
+    "frameIndex": 6,
+    "audioFile": "audio/014.mp3",
+    "captionFile": "captions/014.vtt",
+    "text": "Please draw a digital twin of a building on your screen, including the physical building, its data, and the arrows linking them. Press Continue when you are done.",
+    "durationMs": 12000
+  },
+  {
+    "segmentId": "seg-15",
+    "frameIndex": 7,
+    "audioFile": "audio/015.mp3",
+    "captionFile": "captions/015.vtt",
+    "text": "The digital technology stack includes 5D BIM for cost tracking and secure dashboards. These tools provide executive oversight through custom design automation and workflow optimization.",
+    "durationMs": 10000
+  },
+  {
+    "segmentId": "seg-16",
+    "frameIndex": 7,
+    "audioFile": "audio/016.mp3",
+    "captionFile": "captions/016.vtt",
+    "text": "Power BI dashboards allow for real-time tracking and actionable oversight during the construction lifecycle.",
+    "durationMs": 6000
+  },
+  {
+    "segmentId": "seg-17",
+    "frameIndex": 0,
+    "audioFile": "audio/017.mp3",
+    "captionFile": "captions/017.vtt",
+    "text": "Having explored asset management and the technology stack, we now look at Reach and Value across different sectors.",
+    "durationMs": 8000
+  },
+  {
+    "segmentId": "seg-18",
+    "frameIndex": 8,
+    "audioFile": "audio/018.mp3",
+    "captionFile": "captions/018.vtt",
+    "text": "BIM services are delivered across diverse sectors. These include healthcare, residential projects, rail, metro systems, power, and industrial process plants.",
+    "durationMs": 8000
+  },
+  {
+    "segmentId": "seg-19",
+    "frameIndex": 9,
+    "audioFile": "audio/019.mp3",
+    "captionFile": "captions/019.vtt",
+    "text": "The firm utilizes a global reach and hybrid delivery model. Technical hubs in India provide cost-optimized solutions, while local managers support clients in the US, UK, and Australia.",
+    "durationMs": 12000
+  },
+  {
+    "segmentId": "seg-20",
+    "frameIndex": 10,
+    "audioFile": "audio/020.mp3",
+    "captionFile": "captions/020.vtt",
+    "text": "Risk reduction is a core focus. Proactive constructability reviews and clash detection minimize onsite rework, which helps ensure projects stay on schedule.",
+    "durationMs": 9000
+  },
+  {
+    "segmentId": "seg-21",
+    "frameIndex": 0,
+    "audioFile": "audio/021.mp3",
+    "captionFile": "captions/021.vtt",
+    "text": "With our global reach and risk reduction methods established, we conclude with the future of digital excellence.",
+    "durationMs": 7000
+  },
+  {
+    "segmentId": "seg-22",
+    "frameIndex": 11,
+    "audioFile": "audio/022.mp3",
+    "captionFile": "captions/022.vtt",
+    "text": "The goal is to continue advancing digital excellence across the full asset lifecycle. This involves long-term planning for future project actions.",
+    "durationMs": 9000
+  },
+  {
+    "segmentId": "seg-23",
+    "frameIndex": 12,
+    "audioFile": "audio/023.mp3",
+    "captionFile": "captions/023.vtt",
+    "text": "To transform your project today, you can visit the company website at www.digitra.com. The team is available to explore our building services.",
+    "durationMs": 9000
+  },
+  {
+    "segmentId": "seg-24",
+    "frameIndex": 0,
+    "audioFile": "audio/024.mp3",
+    "captionFile": "captions/024.vtt",
+    "text": "From initial strategy to long-term lifecycle management, Digitra connects engineering excellence with digital technology to improve project outcomes worldwide.",
+    "durationMs": 8000
+  }
+]
